@@ -8,6 +8,7 @@
     const hash = window.location.hash.slice(1);
     if (hash.startsWith('obsidian://')) {
       window.location.href = hash;
+      setTimeout(() => window.close(), 500);
     }
   </script>
 </body>
