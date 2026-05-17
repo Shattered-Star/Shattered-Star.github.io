@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Obsidian Redirect</title>
+</head>
+<body>
+  <script>
+    const hash = window.location.hash.slice(1);
+    if (hash.startsWith('obsidian://')) {
+      window.location.href = hash;
+    }
+  </script>
+</body>
+</html>
